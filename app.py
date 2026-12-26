@@ -64,6 +64,27 @@ def assess_risk(spam_probability):
 st.title("🛡️ Intelligent SMS Triage System")
 
 st.caption(
+    "SWYNEX Technologies | Task 4: Final AI Application"
+)
+
+st.write(
+    "An intelligent SMS classification application "
+    "that uses machine learning to identify potential "
+    "spam, explain predictions and recommend human review."
+)
+
+with st.expander("How to use this application"):
+    st.markdown("""
+    1. Select an example or enter your own SMS message.
+    2. Click **Analyse Message**.
+    3. Review the classification and probability scores.
+    4. Examine the influential words and phrases.
+    5. Manually review uncertain or high-risk messages.
+
+    **Privacy:** Avoid entering confidential information.
+    """)
+
+st.caption(
     "SWYNEX Technologies | Task 3: Intelligent Feature"
 )
 
