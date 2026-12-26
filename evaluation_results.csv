@@ -1,0 +1,15 @@
+Message,Expected,Actual,Spam Probability,Status
+"Hi, are we still meeting tomorrow?",ham,ham,0.11131773041309145,PASS
+Congratulations! Claim your free cash prize now!,spam,spam,0.9460236596051911,PASS
+Your appointment is confirmed for Monday.,ham,ham,0.19315938039504937,PASS
+WIN a FREE holiday! Text WIN now!,spam,spam,0.9725688027279911,PASS
+Your order is ready for collection.,ham,review,0.5004447664734243,REVIEW
+Urgent! Claim your reward before midnight!,spam,spam,0.8332021824911956,PASS
+Please call me when you get home.,ham,ham,0.05473480856610637,PASS
+Free entry! Reply now to win cash!,spam,spam,0.9489480473996195,PASS
+Your account has an important notification.,review,review,0.4687180798838815,PASS
+Your account is suspended. Verify your details.,review,review,0.4074480990706549,PASS
+,invalid,invalid,,PASS
+   ,invalid,invalid,,PASS
+xyzabc qwerty zzz,review,review,,PASS
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA,invalid,invalid,,PASS
