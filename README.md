@@ -382,7 +382,7 @@ and extract it.
 
 Open the application at:
 
-http://localhost:8501
+http://localhost:8504/
 
 ### Step 5: Use the Application
 
